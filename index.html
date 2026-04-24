@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Voices for Vietnam’s Vulnerable Children</title>
+<style>
+
+        :root {
+
+            --primary-navy: #1a365d;
+
+            --accent-orange: #ed8936;
+
+            --danger-red: #c53030;
+
+            --bg-light: #f8fafc;
+
+            --white: #ffffff;
+
+            --text-main: #2d3748;
+
+        }
+ 
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+
+        body { background-color: var(--bg-light); color: var(--text-main); line-height: 1.6; }
+ 
+        nav {
+
+            background: var(--white);
+
+            padding: 1.2rem 8%;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+
+            position: sticky;
+
+            top: 0;
+
+            z-index: 1000;
+
+        }
+ 
+        .logo { font-weight: 800; color: var(--primary-navy); text-transform: uppercase; }
+
+        .nav-links { display: flex; list-style: none; gap: 2rem; align-items: center; }
+
+        .nav-links a { text-decoration: none; color: var(--text-main); font-weight: 600; cursor: pointer; }
+
+        .donate-highlight {
+
+            background-color: var(--accent-orange);
+
+            color: white !important;
+
+            padding: 0.6rem 1.5rem;
+
+            border-radius: 50px;
+
+            transition: transform 0.2s, background-color 0.2s;
+
+        }
+
+        .donate-highlight:hover {
+
+            background-color: #d6762c;
+
+            transform: scale(1.05);
+
+        }
+ 
+        .hero {
+
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), #000 url('https://69e9988e1a4f8ce2d73fbb14.imgix.net/Screenshot%202026-04-23%20at%2018.51.07.png');
+
+            background-size: cover;
+
+            background-position: top center;
+
+            color: var(--white);
+
+            padding: 10rem 10%;
+
+            text-align: center;
+
+        }
+ 
+        .hero-caption {
+
+            font-size: 1.2rem;
+
+            margin-top: 1rem;
+
+            font-weight: 400;
+
+            font-style: italic;
+
+            opacity: 0.9;
+
+        }
+ 
+        section { padding: 4rem 10%; display: none; }
+
+        section.active { display: block; }
+ 
+        .container { max-width: 1000px; margin: 0 auto; background: white; padding: 3rem; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+
+        h2 { color: var(--primary-navy); margin-bottom: 1.5rem; border-bottom: 3px solid var(--accent-orange); display: inline-block; padding-bottom: 5px; }
+
+        h3 { color: var(--primary-navy); margin: 1.5rem 0 1rem; font-size: 1.3rem; }
+
+        p { margin-bottom: 1.5rem; white-space: pre-line; }
+ 
+        .research-journal-text { font-size: 1rem; color: #333; }
+ 
+        .citation-entry {
+
+            padding-left: 2rem;
+
+            text-indent: -2rem;
+
+            margin-bottom: 1.5rem;
+
+            word-wrap: break-word;
+
+        }
+ 
+        .event-box { border-left: 4px solid var(--accent-orange); padding-left: 20px; margin: 20px 0; background: #fffcf9; padding: 20px; }
+
+        .warning-box { background: #fff5f5; border: 1px solid #fc8181; padding: 20px; border-radius: 5px; margin-bottom: 20px; }
+
+        .warning-box strong { color: var(--danger-red); font-size: 1.2rem; }
+ 
+        .donation-btn { 
+
+            display: inline-block; 
+
+            margin-top: 1rem; 
+
+            padding: 1rem 2rem; 
+
+            background: var(--accent-orange); 
+
+            color: white; 
+
+            text-decoration: none; 
+
+            font-weight: bold; 
+
+            border-radius: 5px;
+
+            transition: background 0.3s;
+
+        }
+
+        .donation-btn:hover { background: #d6762c; }
+ 
+        footer { text-align: center; padding: 3rem; font-size: 0.9rem; color: #718096; border-top: 1px solid #eee; background: white; }
+</style>
+</head>
+<body>
+ 
+    <nav>
+<div class="logo">Voices for Vietnam’s Vulnerable Children</div>
+<ul class="nav-links">
+<li><a onclick="showPage('mission')">Our Mission</a></li>
+<li><a onclick="showPage('story')">Story</a></li>
+<li><a onclick="showPage('behind')">Behind the Scenes</a></li>
+<li><a onclick="showPage('awareness')">Awareness</a></li>
+<li><a onclick="showPage('help')">How to Help</a></li>
+<li><a onclick="showPage('citations')">Work Citation</a></li>
+<li><a onclick="showPage('donation')" class="donate-highlight">Donate!</a></li>
+</ul>
+</nav>
+ 
+    <header class="hero">
+<h1>Voices for Vietnam’s Vulnerable Children</h1>
+<p class="hero-caption">“Your kindness should build a future, not fund a trap.”</p>
+</header>
+ 
+    <section id="mission" class="active">
+<div class="container research-journal-text">
+<h2>Our mission</h2>
+<p>Our mission is to support and raise awareness about child exploitation (fire-breathing kids) in Vietnam who are living under dangerous conditions. We created this website to help you understand what goes behind these ‘exciting’ performances that you might not know about. Throughout this website, we will provide simple and clear information about the risks, challenges that these kids face, and how you can deal with these situations; guidance on what to do, and how you can help support our mission.
+ 
+            We aim to encourage thoughtful, helpful, and responsible actions from the public, so that these children are not harmed. We hope to contribute to our mission of supporting and building a better environment where we can protect their well-being.</p>
+</div>
+</section>
+ 
+    <section id="story">
+<div class="container research-journal-text">
+<h2>Story</h2>
+<p>At midnight, Khang (12 years old) stepped into the middle of the street, puffed out his cheeks, took a large gulp of oil, and lit a pre-prepared iron rod wrapped in cloth.
+ 
+            The group of tourists standing around slowly moved away. A few seconds later, in the space that had just opened, a column of fire erupted from the boy's mouth, illuminating the area up to the second floor of a nightclub. The street erupted in cheers and exclamations, as if they were watching a professional circus performance.
+ 
+            After two minutes of performing with fire for entertainment, Khang carried the iron can around the street. Kind and compassionate customers would drop in small change. Of course, it wasn't uncommon for the performance to end with an empty can. "This is my livelihood, and I have to accept that," Khang said with a carefree smile.
+ 
+            And so, every day, from midnight, when the music and the flashing red and blue lights fill Bui Vien Street (District 1, Ho Chi Minh City), that's when children like Khang begin their journey to earn a living.
+ 
+            Fire-breathing, or fire-spitting, is an art form originating from the winemaking industry in ancient Persia. Today, this profession is thriving, becoming a livelihood on the streets of major cities.
+ 
+            In Ho Chi Minh City, in recent years, the sight of children holding gasoline in their mouths and performing fire dances has become familiar to tourists. After performing, the children will directly ask for money or sell a few items to make a living. In addition, to make the performance more appealing, the children also perform a few magic tricks such as swallowing snakes, chewing razor blades, or light bulbs…
+ 
+            While bowing in thanks, Khang wiped the oil still clinging to his mouth. Seeing the group of tourists surprised by his smudged chin, the boy smiled and explained that he had accidentally burned himself a couple of times while fire-breathing but hadn't applied any ointment.
+ 
+            "I've only been practicing fire-breathing for a few days. A few months ago, I was selling lottery tickets and lozenges, but few people bought them. Seeing that my friends were making more money from fire-breathing, I asked to take a few lessons and I've learned it," Khang said.
+ 
+            Similarly, two months ago, after watching some videos on social media, Tài (16 years old, residing in District 2, Ho Chi Minh City) also started learning to breathe fire. Through his failures, the boy mastered the technique to avoid getting burned. Every night, Tài and Khang work to make a living and return home together after each performance.
+ 
+            After midnight, when tourists flock to the crowded Bui Vien street, it's the perfect time for these street children to begin their day of earning money. Each night, a child can breathe fire 10-15 times, earning 200,000-400,000 VND.
+ 
+            But every market has competition, and these street children frequently face arguments and territorial disputes, so they must form groups and rely on each other.
+ 
+            "Compared to our old jobs (selling lottery tickets, collecting scraps), we earn more money now. Sometimes we get generous customers who give us 100,000 dong, so it's worth the hard work," Khang said.</p>
+</div>
+</section>
+ 
+    <section id="behind">
+<div class="container research-journal-text">
+<h2>What risks do they face during these performances?</h2>
+<p>The substances used (usually kerosene or white spirit/mineral spirits) are hydrocarbons, and their effects on a developing child’s body are devastating.</p>
+ 
+            <h3>Respiratory Destruction: “Fire-Breather’s Lung”</h3>
+<p>The most immediate severe risk is Chemical Pneumonia (also called Hydrocarbon Pneumonitis) (“Hydrocarbon Poisoning - Injuries and Poisoning”).
+
+            What happens: When a child mists the fuel out of their mouth, tiny droplets can be accidentally inhaled (aspirated) into the lungs.
+
+            The impact: These chemicals dissolve the protective lining of the lungs (surfactant), causing the lungs to fill with fluid and become inflamed. This can lead to Acute Respiratory Distress Syndrome (ARDS), where the body can no longer get enough oxygen to the blood (Saraf).</p>
+ 
+            <h3>Digestive and Gastrointestinal Damage</h3>
+<p>Since the children hold these fuels in their mouths, accidental swallowing is frequent.
+
+            Chemical Burns: The fuel causes immediate burns to the mouth, throat, and esophagus (“Kerosene Poisoning - UF Health”).
+
+            Stomach Ulcers: Constant ingestion of trace amounts of kerosene leads to chronic stomach pain, nausea, and severe peptic ulcers (“Kerosene Poisoning - UF Health”).</p>
+ 
+            <h3>Neurological & Systemic Poisoning</h3>
+<p>Hydrocarbons are absorbed through the skin of the mouth and the digestive tract into the bloodstream.
+
+            Central Nervous System (CNS) Depression: Inhaling or swallowing these vapors can cause “fuel poisoning”, resulting in dizziness, headaches, confusion, and even seizures or comas (“Mineral Spirits Poisoning: MedlinePlus Medical Encyclopedia”).
+
+            Organ Damage: Long-term exposure is linked to damage in the kidneys and liver, as these organs struggle to filter the toxic petrochemicals out of the child’s system (“Mineral Spirits Poisoning: MedlinePlus Medical Encyclopedia”).</p>
+ 
+            <h3>Long-term Cancer Risks</h3>
+<p>The fuels used on the street often have additives like benzene or sulfurated compounds.
+
+            Carcinogenic Exposure: Benzene is a known human carcinogen. Frequent contact increases the risk of mouth, throat, and lung cancers later in life.</p>
+ 
+            <hr style="margin: 2rem 0; border: 0; border-top: 1px solid #eee;">
+ 
+            <h2>What is happening behind the scenes that you don’t see?</h2>
+<div class="warning-box">
+<strong>Child Exploitation case revealed in Can Tho</strong>
+<p>A recent investigation by the Criminal Police Department and Ninh Ward Police has exposed a disturbing reality behind the city's street performances.</p>
+</div>
+ 
+            <p>On October 14, 2025, authorities dismantled a gang that exploits children for "fire-breathing" acts and street begging.</p>
+ 
+            <h3>The Trap</h3>
+<p>The investigation centered on a man named Luom and his wife, Trang. Despite having no biological relationship with the children in their care, the couple allegedly "raised" them for the purpose of generating income. 
+
+            According to police reports, the operation was highly organized: 
+
+            • The Schedule: Every night between 8:00 PM and 1:00 AM, Luom hired transporters to take the children to high-traffic tourist areas in Tan An, Ninh Kieu, Cai Khe, An Binh, and Hung Phu. 
+
+            • The Surveillance: Children were never truly alone. Luom’s family members acted as "supervisors," watching the children from a distance to make sure they performed and collected money. 
+
+            • The Cycle: After the performances ended, children were taken to internet cafes to wait until the next "shift," effectively keeping them in a cycle of work and digital distraction instead of rest or school.</p>
+ 
+            <h3>A Business of Exploitation</h3>
+<p>The financial breakdown of this operation reveals stark disparity. It is estimated that Luom and Trang pocketed roughly 30 million VND per month from the children's labor. The children are given only 50,000 to 100,000 VND for snacks that are used as a small "reward" to keep them compliant.</p>
+ 
+            <h3>Education vs. Survival</h3>
+<p>This case highlights a heartbreaking trend in Vietnam’s tourism places. Many children are lured into quitting their education because the immediate "satisfaction" of daily cash feels more urgent than a degree. Whether forced by organized gangs or pushed by extreme family poverty, these children are sacrificing their long-term health and futures for a few minutes of "spectacle."</p>
+ 
+            <h3>Why This Matters</h3>
+<p>When tourists tip a child fire-breather, they believe they are helping a hungry child. In reality: 
+
+            1. You may be funding a gang: As seen in the Luom case, most of the money goes to handlers, not the child's well-being. 
+
+            2. You are encouraging health risks: Fire-breathing causes permanent lung damage. If "exploitation business" is profitable, exploitation continues. 
+
+            3. You are supporting the replacement of school with "work": Every dollar earned on the street is a reason for a child-exploiter to keep a child out of the classroom. 
+
+            Before you give, think.</p>
+ 
+            <div class="warning-box">
+<strong>People who do this by choice:</strong>
+<p>We must take action to ensure that no child has to suffer, be harmed, or live in fear during their childhood, especially at such a young and vulnerable age. Every child deserves safety, freedom, and a chance to grow up without fear.</p>
+</div>
+ 
+            <p>According to Dantri.com, Fire-breathing, or fire-spitting, is an art form that originated in ancient Persia as a source of alcoholic beverages. Today, this profession is thriving, becoming a popular street performance in major cities.
+ 
+            In Ho Chi Minh City, in recent years, the sight of children tending charcoal and performing fire dances has become familiar to tourists. After their performances, the children often ask for money or sell a few items to trick students. To create excitement and make the game more engaging, they also perform a few magic tricks like snakes, razor blades, and light bulbs.
+ 
+            While thanking people, Khang wiped oil from his mouth. Seeing the surprised group of tourists, he smiled and explained that he had been unexpectedly burned a few times while fire-breathing but didn't have any fire-spitting equipment.
+ 
+            "I've only been doing fire-breathing for a few days. Last month I went to sell lottery tickets, but few people bought them. Seeing that my friends were making more money from fire-breathing, I asked to learn a few things and then I got to do it," Khang said.
+ 
+            Khang lost his mother shortly after he was born. She passed away after giving birth. When he was four years old, his father decided to go to Cambodia to work and never returned.
+ 
+            After finishing third grade, Khang asked his grandmother for permission to sell lottery tickets in My Tho (Tien Giang). A few months later, still not having enough money for living expenses, he took a bus to Ho Chi Minh City to find work.
+ 
+            "When I first came to the city, I worked at a bar to earn money. At night, I slept at a game arcade or in a park if I didn't have money," Khang shared.
+ 
+            Fire-breathing kids earn money after midnight in the Western Quarter - 5 
+
+            Tourists are not amused by the fire-breathing performances of young children (Photo: Hai Long).
+ 
+            Fortunately, after learning about the fire-breathing trade, Khang and Tai have been working together. At 8 PM, the two children will bring their equipment to Vinh Khanh Street (District 4, Ho Chi Minh City) to breathe fire, then continue to Bui Vien Street in the Western Quarter, working until 2 AM.
+ 
+            "Once the customers leave, I'll take a motorbike back to District 2 to sleep or go to a game arcade," Tai said.
+ 
+            The boy also lost his father at the age of 4. A few years later, Tai followed his mother to Ho Chi Minh City to sell orange juice. At night, he goes alone through the city center streets to earn money.
+ 
+            "Every day I earn a few hundred thousand dong. With the money, besides playing games, I mainly put it into my savings account for my mother," Tai smiled, proudly showing off the 300,000 dong he deposited yesterday.
+ 
+            Similarly, My's family (10 years old) has six siblings, and all six of them cling to the bustling streets of Saigon, working tirelessly through the night to earn money. After receiving flowers and chewing gum from her mother, My and her older brother go to Bui Vien Street to sell their wares until the streets are deserted.
+ 
+            Therefore, we must take action to ensure that no child has to suffer, be harmed, or live in fear during their childhood, especially at such a young and vulnerable age. Every child deserves safety, freedom, and a chance to grow up without fear.</p>
+</div>
+</section>
+ 
+    <section id="awareness">
+<div class="container research-journal-text">
+<h2>Why raising awareness is important</h2>
+<p>In many local places in Vietnam, fire-breathing children are often seen as ‘exotic entertainment’ or ‘street culture’. Raising awareness is about shifting that perspective from entertainment to protection. </p>
+ 
+            <h3>Breaking the cycle of demand</h3>
+<p>Tourists often give money out of admiration, not realizing that high earnings for a child performer can encourage traffickers to keep that child on the street instead of in school. </p>
+ 
+            <h3>Hidden physical dangers</h3>
+<p>Fire-breathing is unacceptable hazardous. Even worse than burns, children often ingest ‘white spirit’ or kerosene, which can lead to chemical pneumonia, respiratory failure, and long-term organ damage. </p>
+ 
+            <h3>Exposing the lack of agency</h3>
+<p>Awareness helps the public understand that these children are rarely there by choice. They are often controlled by child exploiters, or organized groups that takes most of the money that the child performers earn, leaving the child in a cycle of poverty and abuse. </p>
+ 
+            <h3>Empowering the community</h3>
+<p>When tourists and locals are educated, they stop being ‘passive observers’ and become part of the solution by supporting NGOs rather than individual street performers. </p>
+<div class="event-box" style="text-align: center;">
+<p style="font-size: 1.5rem; font-weight: bold; color: var(--accent-orange);">“Your kindness should build a future, not fund a trap.”</p>
+</div>
+</div>
+</section>
+ 
+    <section id="help">
+<div class="container research-journal-text">
+<h2>How to help</h2>
+<h3>Giving responsibly</h3>
+<p>Direct cash rarely stays in the child’s pocket. To truly help, please find reliable organizations that provide food, shelter, and schooling. </p>
+ 
+            <h3>Think before you click</h3>
+<p>Taking photos and tipping for performances makes the business more profitable for exploiters. </p>
+ 
+            <h3>Child Protection Hotline</h3>
+<p>If you encounter children in potentially dangerous or suspicious situations or those who may be at risk, involved in dangerous activities, or in concerning conditions, please contact the Child Protection Hotline (111 or 1022) immediately to report your concerns so trained professional can ensure the safety and well-being of kids. 
+<strong>Hotline: 111 or 1022</strong></p>
+</div>
+</section>
+ 
+    <section id="citations">
+<div class="container research-journal-text">
+<h2>Works Cited</h2>
+<div class="citation-list">
+<div class="citation-entry">Arts, Zen. “Modern Day Dragons: Dangerous Secrets of Fire Breathing - Corporate Event Entertainment & Production Company | Zen Arts.” Corporate Event Entertainment & Production Company | Zen Arts, 24 Nov. 2011, zenartsla.com/modern-day-dragons-dangerous-secrets-fire-breathing/.</div>
+<div class="citation-entry">Blue Dragon. “Street Kids.” Blue Dragon Children’s Foundation, www.bluedragon.org/our-work/street-kids/.</div>
+<div class="citation-entry">“Hydrocarbon Poisoning - Injuries and Poisoning.” MSD Manual Consumer Version, www.msdmanuals.com/home/injuries-and-poisoning/poisoning/hydrocarbon-poisoning.</div>
+<div class="citation-entry">“Kerosene Poisoning - UF Health.” Ufhealth.org, 2024, ufhealth.org/conditions-and-treatments/kerosene-poisoning. Accessed 22 Apr. 2026.</div>
+<div class="citation-entry">“Kerosene Poisoning - UF Health.” Ufhealth.org, 2024, ufhealth.org/conditions-and-treatments/kerosene-poisoning.</div>
+<div class="citation-entry">“Mineral Spirits Poisoning: MedlinePlus Medical Encyclopedia.” Medlineplus.gov, 2023, medlineplus.gov/ency/article/002798.htm. Accessed 22 Apr. 2026.</div>
+<div class="citation-entry">“Mineral Spirits Poisoning: MedlinePlus Medical Encyclopedia.” Medlineplus.gov, 2023, medlineplus.gov/ency/article/002798.htm.</div>
+<div class="citation-entry">News, Tuoi Tre News. “Vietnamese Women, Teen Girls Breathe Fire for Living at Expense of Own Health.” Tuoi Tre News, 4 Mar. 2017, news.tuoitre.vn/vietnamese-women-teen-girls-breathe-fire-for-living-at-expense-of-own-health-10318342.htm. Accessed 18 Apr. 2026.</div>
+<div class="citation-entry">Research Gate, and Alchalabi. “Kerosene Poisoning in Children.” ResearchGate, unknown, 2009, www.researchgate.net/publication/359746781_Kerosene_Poisoning_In_Children. Accessed 18 Apr. 2026.</div>
+<div class="citation-entry">Saraf, Sanjay. “Fire-Breathing Burn.” Indian Dermatology Online Journal, vol. 3, no. 1, 2012, pp. 73–74, www.ncbi.nlm.nih.gov/pmc/articles/PMC3481926/, https://doi.org/10.4103/2229-5178.93491.</div>
+<div class="citation-entry">Thanh. “Thanh: Hope in Ho Chi Minh City.” Blue Dragon Children’s Foundation, 25 Mar. 2026, www.bluedragon.org/stories/thanh/. Accessed 18 Apr. 2026.</div>
+<div class="citation-entry">Tiền Phong TV. “Bản Tin Sáng: Hiện Tượng “Kỳ Quái” Bao Vây Nhà Dân, Hàng Trăm Người Nghẹt Thở, Trẻ Em Kêu Cứu.” YouTube, 7 Apr. 2026, www.youtube.com/watch?v=HhwOFmNYcj0. Accessed 23 Apr. 2026.</div>
+<div class="citation-entry">UNICEF. “Prevention of Child Exploitation.” Www.unicef.org, www.unicef.org/vietnam/prevention-child-exploitation.</div>
+<div class="citation-entry">Vy, Nguyễn, and Loan Tô. “Những Đứa Trẻ Ngậm Dầu Phun Lửa, Kiếm Tiền Sau 0 Giờ ở Phố Tây.” Báo Điện Tử Dân Trí, 22 Nov. 2023, dantri.com.vn/lao-dong-viec-lam/nhung-dua-tre-ngam-dau-phun-lua-kiem-tien-sau-0-gio-o-pho-tay-20231122023202064.htm.</div>
+<div class="citation-entry">https://baonghean.vn/en/cap-vo-chong-ho-chan-dat-tre-phun-lua-xin-tien-kiem-hang-chuc-trieu-dong-moi-thang-10308283.html</div>
+</div>
+</div>
+</section>
+ 
+    <section id="donation">
+<div class="container research-journal-text">
+<h2>Our Mission</h2>
+<p>We are proud to partner with Blue Dragon Children’s Foundation, a global organization that works to combat human trafficking and the exploitation of children in Vietnam. While this website and its content are independently created, we collaborate with our partner to raise awareness and connect people to meaningful ways to support their mission.
+ 
+            The Blue Dragon organization plays a vital role in providing protection, guidance, and resources for children in need. If you would like to lend a hand in this mission, please visit their official website through the link below to learn more or to make a donation.</p>
+<div style="text-align: center; margin-top: 2rem;">
+<a href="https://www.bluedragon.org/" target="_blank" class="donation-btn">Visit Blue Dragon Official Site</a>
+</div>
+</div>
+</section>
+ 
+    <footer>
+<p>&copy; 2026 Voices for Vietnam’s Vulnerable Children</p>
+</footer>
+ 
+    <script>
+
+        function showPage(pageId) {
+
+            const sections = document.querySelectorAll('section');
+
+            sections.forEach(s => s.classList.remove('active'));
+
+            document.getElementById(pageId).classList.add('active');
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+
+        }
+</script>
+</body>
+</html>
+ 
